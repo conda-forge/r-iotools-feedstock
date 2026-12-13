@@ -3,7 +3,7 @@
 
 package:
   name: r-iotools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b7b7610e1a5e4e02ba261bbf895eadb70c535fcc68ace70099be27fa062f4ab2
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
